@@ -24,8 +24,6 @@ This project analyses 777 purchase order records across 5 suppliers and 5 produc
 
 ## Dashboard Highlights
 
-![Procurement Dashboard Charts](images/dashboard-charts.png)
-
 - Supplier-wise and category-wise spend analysis
 - Monthly procurement spending trends
 - Supplier compliance and defect analysis
